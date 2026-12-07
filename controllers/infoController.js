@@ -14,7 +14,7 @@ const INFO_TYPES = {
     groups: "aboutSwimmingGroups",    
 }
 
-const infoQuery = `*[_type == "safetyInfo"] | order(mainSectionNumber asc){
+const infoQuery = `*[_type == $type] | order(mainSectionNumber asc){
     _id,
     mainSectionTitle,
     mainSectionNumber,
